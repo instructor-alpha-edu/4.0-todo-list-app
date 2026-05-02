@@ -1,0 +1,41 @@
+@import "./reset.css";
+@import "./variables.css";
+
+body {
+  font-family: "Google Sans", sans-serif;
+  background: var(--bg);
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-green {
+  border: 1px solid var(--green);
+  background: var(--green);
+}
+
+.btn-green:hover {
+  background: #fff;
+  color: var(--green);
+}
+
+.btn-red {
+  border: 1px solid var(--red);
+  background: var(--red);
+}
+
+.btn-red:disabled:hover {
+  background: var(--red) !important;
+  color: var(--white) !important;
+  cursor: not-allowed;
+}
+
+.btn-red:hover {
+  background: #fff;
+  color: var(--red);
+}
